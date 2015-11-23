@@ -10,6 +10,13 @@ Modify the setup.py to [skip detection of sdl2 libraries](https://github.com/ucl
 
     $ sdl2-config --cflags --libs
 
+For gstreamer, use
+
+    $ pkg-config --cflags gstreamer-1.0
+    $ pkg-config --libs gstreamer-1.0
+
+to find the necessary flags. (https://github.com/uclatommy/kivy/commit/3b5c4193d4ad21682b7c6c7184b5e2b52e44ea05)[Here's how I modified setup.py to compile with gstreamer.]
+
 Open terminal and `cd` into the kivy directory. Compile kivy
 
     $ python3 setup.py build_ext --inplace -f
