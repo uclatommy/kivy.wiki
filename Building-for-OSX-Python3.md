@@ -1,5 +1,7 @@
 # Build for OSX and Python3
 
+The kivy documentation recommends installing dependencies using brew, however, the setup.py file looks for these dependencies in the OS X frameworks library. Brew does not install to these directories, so a modification is needed in setup.py to look for these dependencies where brew had installed them.
+
     $ brew install sdl2
     $ brew install sdl2_image
     $ brew install sdl2_ttf
@@ -15,7 +17,7 @@ For gstreamer, use
     $ pkg-config --cflags gstreamer-1.0
     $ pkg-config --libs gstreamer-1.0
 
-to find the necessary flags. [Here's how I modified setup.py to compile with gstreamer.](https://github.com/uclatommy/kivy/commit/3b5c4193d4ad21682b7c6c7184b5e2b52e44ea05)
+[Here's how I modified setup.py to compile with gstreamer.](https://github.com/uclatommy/kivy/commit/3b5c4193d4ad21682b7c6c7184b5e2b52e44ea05)
 
 Open terminal and `cd` into the kivy directory. Compile kivy
 
