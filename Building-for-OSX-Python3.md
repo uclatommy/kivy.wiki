@@ -8,7 +8,7 @@ The kivy documentation recommends installing dependencies using brew, however, t
     $ brew install sdl2_mixer
     $ brew install gstreamer
 
-Modify the setup.py to [skip detection of sdl2 libraries and set the link flags manually.](https://github.com/uclatommy/kivy/commit/04dac0f5f70b29475f9449462e1bdfad0c79b962). If you need to find the correct link flags, type this in terminal:
+Modify the setup.py to [skip detection of sdl2 libraries and set the link flags manually.](https://github.com/uclatommy/kivy/commit/04dac0f5f70b29475f9449462e1bdfad0c79b962) If you need to find the correct link flags, type this in terminal:
 
     $ sdl2-config --cflags --libs
 
