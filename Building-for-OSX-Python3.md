@@ -15,7 +15,7 @@ For gstreamer, use
     $ pkg-config --cflags gstreamer-1.0
     $ pkg-config --libs gstreamer-1.0
 
-to find the necessary flags. (https://github.com/uclatommy/kivy/commit/3b5c4193d4ad21682b7c6c7184b5e2b52e44ea05)[Here's how I modified setup.py to compile with gstreamer.]
+to find the necessary flags. [Here's how I modified setup.py to compile with gstreamer.](https://github.com/uclatommy/kivy/commit/3b5c4193d4ad21682b7c6c7184b5e2b52e44ea05)
 
 Open terminal and `cd` into the kivy directory. Compile kivy
 
